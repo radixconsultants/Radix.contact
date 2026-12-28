@@ -363,7 +363,33 @@ header .links a[href="#contact"]{-webkit-text-fill-color:#fff}
 .map-preview{height:100%;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:linear-gradient(145deg,#edf7f7,#d8e9ed);color:#285669}.map-preview strong{font-size:22px}.map-preview span{font-size:12px}
 .preview-toast{position:fixed;bottom:16px;left:16px;max-width:calc(100vw - 100px);background:white;color:#123849;padding:10px 15px;border-radius:12px;z-index:100;font:12px system-ui;box-shadow:0 3px 15px #12384922}
 @media (max-width:720px){header .links[data-closed="true"]{display:none}}
-</style><meta name="robots" content="index,follow"><link rel="canonical" href="https://radix.contact/index-es.html"><meta property="og:url" content="https://radix.contact/index-es.html"><meta property="og:image" content="https://radix.contact/hero-costa-aerea.webp"><style>.rpas-photo-figure,.certificate-figure{margin:14px 0 0}.rpas-photo-figure .record-rpas-photo{display:block;margin:0;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px}.rpas-photo-figure figcaption,.certificate-figure figcaption{font-size:10px;line-height:1.6;color:var(--muted);margin-top:8px}.certificate-details{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.certificate-details summary{font-size:12px;font-weight:700;cursor:pointer;color:var(--navy)}.certificate-figure>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:white}.certificate-figure img{display:block;width:100%;height:auto}.experience-grid{align-items:start}.certificate-figure figcaption{font-weight:400}.rpas-certificate{overflow:hidden}.rpas-record{overflow:hidden}</style><link rel="alternate" hreflang="es" href="https://radix.contact/"><link rel="alternate" hreflang="en" href="https://radix.contact/index-es.html"><link rel="alternate" hreflang="x-default" href="https://radix.contact/"></head>
+</style><meta name="robots" content="index,follow"><link rel="canonical" href="https://radix.contact/index-es.html"><meta property="og:url" content="https://radix.contact/index-es.html"><meta property="og:image" content="https://radix.contact/hero-costa-aerea.webp"><style>.rpas-photo-figure,.certificate-figure{margin:14px 0 0}.rpas-photo-figure .record-rpas-photo{display:block;margin:0;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px}.rpas-photo-figure figcaption,.certificate-figure figcaption{font-size:10px;line-height:1.6;color:var(--muted);margin-top:8px}.certificate-details{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.certificate-details summary{font-size:12px;font-weight:700;cursor:pointer;color:var(--navy)}.certificate-figure>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:white}.certificate-figure img{display:block;width:100%;height:auto}.experience-grid{align-items:start}.certificate-figure figcaption{font-weight:400}.rpas-certificate{overflow:hidden}.rpas-record{overflow:hidden}</style><link rel="alternate" hreflang="es" href="https://radix.contact/"><link rel="alternate" hreflang="en" href="https://radix.contact/index-es.html"><link rel="alternate" hreflang="x-default" href="https://radix.contact/"><style>
+/* Uniform card geometry on both language versions. */
+.project-grid,.services-grid{align-items:start}
+.project-card,.project-card:not([open]){align-self:start}
+.project-summary{height:auto;display:flex;flex-direction:column}
+.project-cover{width:100%;flex:none;aspect-ratio:1.7}
+.project-body{width:100%;flex:none;min-width:0}
+.project-title{display:block;width:100%;min-height:var(--project-title-height,0px);overflow-wrap:anywhere}
+.project-toggle{margin-top:auto}
+.project-card[open] .project-summary{height:auto}
+.service-card{align-self:stretch;display:flex;flex-direction:column}
+.service-image{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;flex:none}
+.service-content{display:flex;flex:1;flex-direction:column;min-width:0}
+.service-content h4{min-height:var(--service-title-height,0px)}
+.service-contact{margin-top:auto;padding-top:17px;align-self:flex-start}
+.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;align-items:stretch}
+.experience-grid>.record,.experience-grid>.degree,.experience-grid>.courses{margin:0;min-width:0;padding:20px 22px}
+.experience-grid .rpas-record,.experience-grid .rpas-certificate{display:flex;flex-direction:column}
+.rpas-record h3{font-size:15px;line-height:1.65}
+.rpas-record h3 small{font-weight:400}
+.rpas-photo-figure,.certificate-figure{margin:14px 0 0}
+.rpas-photo-figure .record-rpas-photo,.certificate-figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;border-radius:12px}
+.rpas-photo-figure .record-rpas-photo{object-fit:cover}
+.certificate-figure img{object-fit:contain;background:#fff;border:1px solid var(--line)}
+.certificate-label{display:block;font-size:12px;font-weight:700;color:var(--navy);margin:14px 0 0}
+@media(max-width:850px){.experience-grid{grid-template-columns:1fr;gap:14px}}
+</style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
@@ -599,20 +625,26 @@ header .links a[href="#contact"]{-webkit-text-fill-color:#fff}
     <span class="eyebrow">03 / Technical experience</span>
     <h2>Expertise behind every project.</h2>
     <div class="experience-grid">
-      <div>
-        <details class="record rpas-record" open>
-          <summary>RPAS Pilot &amp; Remote Sensing Specialist<small>FAA Part 107 · Applied remote sensing and advanced sensors · Mérida</small></summary><figure class="rpas-photo-figure"><img class="record-rpas-photo" src="rpas-dron.webp" alt="Drone in field operation for remote sensing" width="1248" height="832"><figcaption>RPAS aircraft field operations</figcaption></figure>
+      <article class="record rpas-record">
+          <h3>RPAS Pilot &amp; Remote Sensing Specialist<small>FAA Part 107 · Applied remote sensing and advanced sensors · Mérida</small></h3><figure class="rpas-photo-figure"><img class="record-rpas-photo" src="rpas-dron.webp" alt="Drone in field operation for remote sensing" width="1248" height="832"><figcaption>RPAS aircraft field operations</figcaption></figure>
           <p>Planning and operation of RPAS missions integrating advanced payloads (LiDAR, FLIR thermal, multispectral and RGB sensors). Flights for precision agriculture, non-invasive wildlife surveys, shallow-water bathymetry, canopy-penetrating 3D terrain modeling and characterization of mangroves and coastal ecosystems under aviation safety protocols.</p>
-        </details>
-        <details class="record">
+        </article>
+      <div class="degree rpas-certificate"><small>Aviation Certification · Historical documentation</small><h3>sUAS / RPAS Remote Pilot (FAA Part 107)</h3>
+<span class="certificate-label">FAA Remote Pilot Certificate</span>
+<figure class="certificate-figure"><img src="rpas-certificado-publico.png" alt="Temporary FAA remote pilot certificate of Nicolás Andrés Medina Razo, private information redacted" width="1062" height="1088">
+<figcaption>Issued May 15, 2023. Historical temporary certificate (valid for 120 days); it does not establish current certification status. Personal data protected.</figcaption></figure>
+</div>
+      <details class="record">
           <summary>Project Supervisor<small>Ducks Unlimited de México (DUMAC) · Mérida · 2014–2016</small></summary>
           <p>Rehabilitation projects involving sampling for laboratory analysis of physicochemical variables and monitoring of waterbirds and mangrove seedlings as success indicators. Field monitoring, statistical analysis of databases and preparation of technical studies.</p>
         </details>
-        <details class="record">
+      <div class="degree"><small>2014</small><h3>Bachelor's Degree in Biology / Marine Biology (UADY)</h3></div>
+      <details class="record">
           <summary>Operations Lead (Bird Section)<small>COPREMIA S.C.P. · 2015</small></summary>
           <p>Design and execution of ornithological sampling by capture and visual detection within an area designated for a wind farm in Dzilam de Bravo, Yucatán, to support preparation of the environmental impact assessment.</p>
         </details>
-        <details class="record">
+      <div class="degree"><small>2019</small><h3>Master of Science in Tropical Natural Resource Management</h3></div>
+      <details class="record">
           <summary>Environmental Consultant<small>2018–2021 · 2021–2022</small></summary>
           <ul class="organizations">
             <li>AXIS INGENIERIA Y MEDIO AMBIENTE · 2018–2021</li>
@@ -621,16 +653,7 @@ header .links a[href="#contact"]{-webkit-text-fill-color:#fff}
           <p>Drafting, planning and execution of technical and scientific studies for environmental impact assessments, soil studies, flora and fauna surveys, environmental risk and feasibility assessments.</p>
           <p>Direct liaison with project developers, field monitoring, GIS processing and statistical analyses. Interpretation of findings under Mexican regulations to identify and assess impacts, define mitigation measures and respond to authority observations.</p>
         </details>
-      </div>
-      <div>
-        <div class="degree rpas-certificate"><small>Aviation Certification · Historical documentation</small><h3>sUAS / RPAS Remote Pilot (FAA Part 107)</h3>
-<details class="certificate-details" open><summary>FAA Remote Pilot Certificate</summary>
-<figure class="certificate-figure"><a href="rpas-certificado-publico.png" download="Certificado_RPAS_vista_publica.png" title="Download a copy with personal details redacted"><img src="rpas-certificado-publico.png" alt="Temporary FAA remote pilot certificate of Nicolás Andrés Medina Razo, private information redacted" width="1062" height="1088"></a>
-<figcaption>Issued May 15, 2023. Historical temporary certificate (valid for 120 days); it does not establish current certification status. Personal data protected.</figcaption></figure>
-</details></div>
-        <div class="degree"><small>2014</small><h3>Bachelor's Degree in Biology / Marine Biology (UADY)</h3></div>
-        <div class="degree"><small>2019</small><h3>Master of Science in Tropical Natural Resource Management</h3></div>
-        <details class="courses">
+      <details class="courses">
           <summary>Courses, workshops and technical specializations</summary>
           <ul>
             <li>LiDAR and 3D Photogrammetry Operation and Data Processing<span>Pix4Dmapper, Agisoft Metashape, Pix4Dfields and QGIS/ArcGIS</span></li>
@@ -646,7 +669,6 @@ header .links a[href="#contact"]{-webkit-text-fill-color:#fff}
             <li>Multivariate Analysis for Ecology and Systematics<span>Graduate Studies and Research Unit – CCBA – UADY</span></li>
           </ul>
         </details>
-      </div>
     </div>
   </div>
 </section>
@@ -783,5 +805,40 @@ form.addEventListener('submit',async event=>{
  finally{submit.disabled=false;}
 });
 });
+
+/* Measure intrinsic titles after layout so every project card has the same
+   collapsed header height, and service headings align within each grid row. */
+(function(){
+ const projects=document.querySelector('.project-grid');
+ const grids=[...document.querySelectorAll('.services-grid')];
+ function alignCards(){
+  if(projects){
+   projects.style.removeProperty('--project-title-height');
+   const titles=[...projects.querySelectorAll('.project-title')];
+   if(titles.length) projects.style.setProperty('--project-title-height',Math.ceil(Math.max(...titles.map(t=>t.getBoundingClientRect().height)))+'px');
+  }
+  grids.forEach(grid=>{
+   const cards=[...grid.querySelectorAll(':scope > .service-card')];
+   cards.forEach(card=>card.style.removeProperty('--service-title-height'));
+   if(!grid.getClientRects().length||!grid.clientWidth)return;
+   const rows=new Map();
+   cards.forEach(card=>{
+    const y=Math.round(card.getBoundingClientRect().top);
+    if(!rows.has(y))rows.set(y,[]);
+    rows.get(y).push(card);
+   });
+   rows.forEach(row=>{
+    const height=Math.ceil(Math.max(...row.map(card=>card.querySelector('h4').getBoundingClientRect().height)));
+    row.forEach(card=>card.style.setProperty('--service-title-height',height+'px'));
+   });
+  });
+ }
+ let frame;
+ function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(alignCards);}
+ window.addEventListener('resize',schedule,{passive:true});
+ document.querySelectorAll('.services-more,.service-scope,.project-card').forEach(item=>item.addEventListener('toggle',schedule));
+ if(document.fonts)document.fonts.ready.then(schedule);
+ alignCards();
+})();
 </script></body>
 </html>
