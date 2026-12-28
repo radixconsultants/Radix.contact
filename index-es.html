@@ -1,12 +1,787 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RADIX | Consultoría ambiental</title>
-<link rel="canonical" href="https://radix.contact/">
-<script>location.replace("https://radix.contact/" + location.search + location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0;url=https://radix.contact/"></noscript>
-</head>
-<body><p>La página de RADIX se encuentra en <a href="https://radix.contact/">radix.contact</a>.</p></body>
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#17333d">
+<meta name="description" content="Environmental impact studies, mangrove restoration, flora and fauna, mapping, RPAS / drones and applied LiDAR technology.">
+<meta property="og:title" content="RADIX | Conservation as the root of development">
+<meta property="og:description" content="Environmental impact studies, mangrove restoration, flora and fauna, mapping, RPAS / drones and applied LiDAR technology.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RADIX">
+
+<meta property="og:image:alt" content="RADIX">
+<title>RADIX | Conservation as the root of development</title>
+
+<!-- Favicon / PWA tags -->
+
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+
+<style>
+:root{
+  --navy:#17333d;
+  --blue:#1d72b8;
+  --cyan:#35c0e6;
+  --aqua:#7ee6df;
+  --rose:#cc7696;
+  --pink:#eb7f8f;
+  --ink:#17333d;
+  --muted:#5c747d;
+  --line:#d9eaf0;
+  --paper:#f6fcfd;
+  --reading-progress:0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Poppins,system-ui,sans-serif;line-height:1.65;font-size:14px}
+a{color:inherit;text-underline-offset:4px}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit}
+button,summary{cursor:pointer}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;color:var(--navy)}
+h2{font-size:clamp(29px,4vw,48px);line-height:1.07;letter-spacing:-.055em;font-weight:700}
+h3{font-size:18px;line-height:1.35;font-weight:700}
+button,a,input,select,textarea,summary{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.skip{position:fixed;top:-100px;left:16px;background:var(--navy);color:white;padding:12px 18px;border-radius:12px;z-index:100;text-decoration:none}
+.skip:focus{top:10px}
+
+/* Header */
+header{position:sticky;top:0;z-index:30;background:#f8ffffe9;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+header:before{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--rose));transform:scaleX(var(--reading-progress));transform-origin:left;pointer-events:none}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand-well{display:flex;align-items:center;flex-shrink:0;text-decoration:none}
+.logo{display:block;width:auto;height:58px}
+.logo img{display:block;height:58px;width:auto;object-fit:contain}
+.links{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+.links a{font-size:11px;font-weight:700;text-decoration:none;transition:color .2s}
+.links a:hover{color:var(--rose)}
+.links a[href="#contact"]{background:linear-gradient(135deg,var(--rose),var(--pink));color:white;padding:9px 18px;border-radius:24px;box-shadow:0 6px 16px #cc769635}
+.links a[href="#contact"]:hover{color:white;opacity:.92}
+.language{border:1px solid #b9dce9;border-radius:22px;padding:6px 12px;background:white;color:var(--navy)}
+.menu{display:none;background:white;border:1px solid #b9dce9;border-radius:22px;padding:8px 14px;color:var(--navy);font-size:11px;font-weight:700}
+
+/* Hero */
+.eyebrow,.kicker,.mono{font:10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);display:block;margin-bottom:12px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:650px;display:flex;align-items:center;padding:86px 0 60px;background:#dff4f7}
+.hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.85}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,38,57,.465) 0%,rgba(18,56,73,.425) 52%,rgba(18,56,73,.167) 100%)}
+.hero-grid{position:relative;z-index:1}
+.hero-copy{max-width:820px}
+.hero .eyebrow{color:#9beee7}
+.hero h1{font-size:clamp(42px,6.5vw,82px);line-height:.99;letter-spacing:-.065em;color:white;font-weight:800;margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:#8ce5dd}
+.hero p{font-size:clamp(15px,1.6vw,18px);color:#e3f4f6;max-width:720px;line-height:1.65;margin:0}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:26px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:28px;border:0;background:linear-gradient(135deg,var(--rose),var(--pink));color:white;text-decoration:none;font-size:11px;font-weight:800;box-shadow:0 9px 24px #081d2a55;transition:transform .2s,opacity .2s}
+.button:hover{transform:translateY(-2px);opacity:.95}
+.actions>a:not(.button){display:inline-flex;align-items:center;padding:13px 20px;border-radius:28px;background:#ffffff18;border:1px solid #ffffff80;color:white;text-decoration:none;font-size:11px;font-weight:700;backdrop-filter:blur(8px);transition:background .2s}
+.actions>a:not(.button):hover{background:#ffffff2b}
+.hero-topics{display:flex;gap:9px;flex-wrap:wrap;margin:34px 0 0}
+.hero-topics a{border:1px solid #ffffff55;border-radius:30px;padding:7px 14px;font-size:10px;font-weight:700;background:#ffffff18;color:white;backdrop-filter:blur(8px);text-decoration:none;transition:background .2s,border-color .2s}
+.hero-topics a:hover{background:#ffffff30;border-color:#9beee7}
+.hero-note{display:block;font-size:10px;color:#c6e1e6;margin-top:22px}
+
+/* Sections */
+.section{padding:76px 0;border-bottom:1px solid var(--line)}
+.portfolio-heading{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:30px}
+.portfolio-heading h2{max-width:780px}
+
+/* Consulting Project Cards */
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:start;counter-reset:project}
+.project-card{min-width:0;background:linear-gradient(145deg,#fff,#eaf7fa);border:1px solid white;border-radius:22px;overflow:hidden;box-shadow:7px 9px 25px #1d72b80c;counter-increment:project}
+.project-summary{display:block;list-style:none;position:relative}
+.project-summary::-webkit-details-marker{display:none}
+.project-summary::marker{content:''}
+.project-cover{display:block;aspect-ratio:1.7;overflow:hidden;position:relative;background:#d9eaf0}
+.project-cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.project-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#102b3d90,transparent 65%);pointer-events:none}
+.project-summary:hover img{transform:scale(1.04)}
+.project-body{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px 24px}
+.project-body:before{content:'0' counter(project) ' / PROJECT';font:10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:var(--rose)}
+.project-title{font-size:16px;font-weight:700;color:var(--navy);line-height:1.4}
+.project-toggle{padding:9px 16px;font-size:10px;background:#dff6f5;color:var(--blue);box-shadow:none;pointer-events:none}
+.project-toggle:after{content:'+';font-size:14px;font-weight:700}
+.project-less{display:none}
+.project-card[open] .project-less{display:inline}
+.project-card[open] .project-more{display:none}
+.project-card[open] .project-toggle:after{content:'−'}
+.project-content{padding:0 24px 24px;border-top:1px solid var(--line);margin-top:4px;padding-top:18px}
+.project-content ul{margin:0;padding-left:18px}
+.project-content li{font-size:12px;color:var(--muted);line-height:1.7;margin-bottom:7px}
+.project-content p{font-size:11px;margin-top:14px;color:var(--muted)}
+.image-note,.project-confidentiality{font-size:11px;color:var(--muted);margin-top:18px;max-width:750px}
+.project-confidentiality{margin-top:6px}
+
+/* Dark Section: Capabilities / Restoration */
+#capabilities{background:var(--paper);border-bottom:1px solid var(--line)}
+.technical{background:linear-gradient(125deg,#17333d,#1d72b8 65%,#507a75);color:#e7f4f8;border-radius:27px;padding:clamp(26px,5vw,48px);position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.technical:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff25;border-radius:50%;right:-100px;top:-140px;box-shadow:0 0 0 38px #ffffff0c,0 0 0 78px #ffffff08;pointer-events:none}
+.projects-visible{grid-column:1/-1;position:relative;z-index:1;margin-bottom:10px}
+.projects-visible .eyebrow{color:#8ce5dd}
+.projects-visible h2{color:white;max-width:780px}
+.project-list{list-style:none;margin:26px 0 12px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:record}
+.project-list li{counter-increment:record;border:1px solid #ffffff2c;border-radius:16px;padding:18px;background:#ffffff12}
+.project-list li:before{content:'0' counter(record);display:block;font:10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:#8ce5dd;margin-bottom:8px}
+.project-list h3{font-size:13px;font-weight:600;line-height:1.5;color:white}
+.technical>details{position:relative;z-index:1;padding:22px 24px;border:1px solid #ffffff2c;border-radius:20px;background:#ffffff12;min-width:0}
+.technical summary{list-style:none;position:relative;padding-right:30px}
+.technical summary::-webkit-details-marker{display:none}
+.technical summary:after{content:'+';position:absolute;right:0;top:0;font-size:22px;font-weight:400;color:#8ce5dd;line-height:1}
+.technical details[open]>summary:after{content:'−'}
+.technical summary h2{font-size:18px;letter-spacing:-.02em;line-height:1.3;color:white;font-weight:700}
+.technical p{font-size:12px;line-height:1.7;color:#e0edf3;margin:16px 0}
+.technical ul{padding-left:18px;margin:0}
+.technical li{font-size:12px;color:#e7f4f8;line-height:1.65;margin-bottom:9px}
+.technical li strong{color:#9beee7}
+
+/* Experience Section */
+.experience-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;margin-top:30px}
+.record{background:white;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:14px}
+.record summary{font-size:15px;font-weight:700;color:var(--navy);list-style:none}
+.record summary::-webkit-details-marker{display:none}
+.record small{display:block;font:10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:var(--blue);margin-top:6px;text-transform:uppercase}
+.record p{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7}
+.organizations{font-size:12px;color:var(--muted);padding-left:18px;margin:12px 0 0}
+.degree{background:linear-gradient(145deg,#fff,#eaf7fa);border:1px solid white;border-radius:18px;padding:20px 22px;margin-bottom:14px;box-shadow:7px 9px 25px #1d72b80c}
+.degree small{display:block;font:10px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:var(--rose);margin-bottom:6px;text-transform:uppercase}
+.degree h3{font-size:16px;color:var(--navy)}
+.courses{background:white;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.courses summary{font-size:14px;font-weight:700;color:var(--navy)}
+.courses ul{padding-left:18px;margin-top:14px}
+.courses li{font-size:12px;color:var(--ink);margin-bottom:12px}
+.courses li span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+
+/* Contact Section */
+.contact{background:linear-gradient(145deg,#e8f9f8,#e9f3fc);border-bottom:0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.contact-intro h2{font-size:clamp(34px,4.5vw,56px)}
+.contact-intro>p{max-width:420px;margin:16px 0;color:var(--muted);font-size:13px}
+.contact-info{display:grid;gap:8px;margin:24px 0;font-size:14px}
+.contact-info a{font-weight:700;color:var(--blue);text-decoration:none}
+.contact-info a:hover{color:var(--rose)}
+.contact-info span{font-size:12px;color:var(--muted)}
+.form-panel{background:white;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:7px 9px 25px #1d72b80c}
+.form-head{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+label{font-size:11px;font-weight:600;color:var(--navy)}
+input,select,textarea{width:100%;min-width:0;padding:11px 14px;border:1px solid #b9dce9;border-radius:14px;background:var(--paper);color:var(--ink);font-size:12px;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;background:white}
+textarea{resize:vertical;min-height:96px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:18px 0;font-size:10px;color:var(--muted);font-weight:400}
+.consent input{width:16px;height:16px;flex-shrink:0;accent-color:var(--rose);margin-top:2px}
+.form-panel .button{width:100%;padding:14px 20px}
+.form-status{font-size:12px;margin-top:12px;color:var(--blue);font-weight:600}
+.form-status.error{color:#b91c1c}
+.form-foot{font-size:10px;color:var(--muted);margin-top:10px}
+button:disabled{opacity:.55;cursor:wait}
+
+/* AI Assistant */
+.assistant{margin-top:24px;background:white;border:1px solid var(--line);border-left:4px solid var(--rose);border-radius:0 18px 18px 0;padding:18px 20px;font-size:12px}
+.assistant summary{font-size:13px;font-weight:700;color:var(--navy)}
+.assistant p{font-size:11px;color:var(--muted);margin:10px 0}
+.assistant label{display:block;margin:10px 0 6px}
+.assistant button{margin-top:10px;padding:10px 18px;font-size:11px}
+.chatlog{max-height:240px;overflow:auto;display:grid;gap:8px;margin-top:10px}
+.chatlog p{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 12px;border-radius:12px;background:var(--paper);border:1px solid var(--line);margin:0;color:var(--ink)}
+.chat-status{font-size:11px;margin-top:10px;color:var(--blue)}
+
+/* Footer */
+footer{background:var(--navy);color:#d5e5ed;padding:30px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:11px;flex-wrap:wrap}
+.foot-brand{display:flex;align-items:center;gap:18px}
+.foot-brand img{height:52px;width:auto;object-fit:contain}
+.footer-inner a{color:#9beee7;font-weight:600;text-decoration:none}
+.footer-inner a:hover{text-decoration:underline}
+
+.reveal{transition:opacity .7s,transform .7s}
+.reveal.pending{opacity:0;transform:translateY(18px)}
+
+@media(max-width:850px){
+  .project-grid,.technical,.contact-grid,.experience-grid{grid-template-columns:1fr}
+  .project-list{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 30px)}
+  .nav{min-height:70px}
+  .logo img{height:48px}
+  .menu{display:block}
+  .links{position:absolute;top:69px;left:0;right:0;padding:18px;flex-direction:column;align-items:stretch;gap:10px;background:#f8ffff;border-bottom:1px solid var(--line)}
+  .links a{text-align:center;padding:8px}
+  .hero{min-height:600px;padding:64px 0 48px}
+  .section{padding:52px 0}
+  .project-list,.fields{grid-template-columns:1fr}
+  .foot-brand{flex-direction:column;align-items:flex-start;gap:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important}
+  .reveal.pending{opacity:1;transform:none}
+}
+
+/* Keep the intended palette when mobile browsers apply automatic darkening. */
+:root{color-scheme:only light}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+header{-webkit-backdrop-filter:blur(18px);color:#17333d}
+header .links a:not([href="#contact"]),header .menu{color:#17333d;-webkit-text-fill-color:#17333d}
+header .links a[href="#contact"]{-webkit-text-fill-color:#fff}
+.hero{color:#fff;background-color:#123849}
+.hero-photo{z-index:0}
+.hero:after{z-index:1;pointer-events:none}
+.hero-grid{z-index:2;min-width:0}
+.hero h1{color:#fff;-webkit-text-fill-color:#fff}
+.hero h1 em{color:#8ce5dd;-webkit-text-fill-color:#8ce5dd}
+.hero p{color:#e3f4f6;-webkit-text-fill-color:#e3f4f6}
+.hero .eyebrow{color:#9beee7;-webkit-text-fill-color:#9beee7}
+.hero .actions a,.hero-topics a{color:#fff;-webkit-text-fill-color:#fff}
+.hero-note{color:#c6e1e6;-webkit-text-fill-color:#c6e1e6}
+@media(max-width:720px){
+  header{background:#f8ffff}
+  .nav{gap:12px}
+  .brand-well{min-width:0;flex-shrink:1}
+  .logo{height:auto}
+  .logo img{width:min(178px,48vw);height:auto}
+  .menu{min-height:44px;flex-shrink:0}
+  .links{top:100%}
+  .links a{min-height:44px;display:flex;align-items:center;justify-content:center}
+  .hero{min-height:600px;padding:48px 0 40px}
+  .hero:after{background:linear-gradient(90deg,rgba(11,38,57,.47),rgba(18,56,73,.41))}
+  .hero h1{font-size:clamp(36px,10vw,52px);line-height:1.08;letter-spacing:-.045em;overflow-wrap:break-word}
+  .hero .eyebrow{font-size:9px;line-height:1.6;letter-spacing:.12em}
+  .hero p{font-size:15px;line-height:1.7}
+  .hero .actions{align-items:stretch}
+  .hero .actions a{min-height:44px;max-width:100%;text-align:center;justify-content:center}
+  .hero-topics{margin-top:26px}
+  .hero-topics a{min-height:44px;display:flex;align-items:center}
+  .hero-note{line-height:1.6}
+  .foot-brand{min-width:0;max-width:100%}
+  .foot-brand img{max-width:100%;height:auto;width:218px}
+  input,select,textarea{font-size:16px}
+}
+@media(max-width:400px){
+  .hero .actions{flex-direction:column}
+  .hero .actions a{width:100%}
+}
+
+
+/* Careers / Carreras */
+.careers{background:linear-gradient(145deg,#e9f7fa,var(--paper) 55%,#fceff3)}
+.careers-heading{max-width:780px;margin-bottom:32px}.careers-heading p{margin-top:18px;color:var(--muted)}
+.careers-about{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:30px 0}
+.careers-about article,.career-role{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.careers-about p{margin-top:12px;color:var(--muted)}.careers-values{padding:24px 0 32px;max-width:850px}.careers-values p{margin-top:12px}
+.career-roles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 40px}.career-role summary{font-weight:700;font-size:16px;line-height:1.5}.career-role summary small{display:block;color:var(--blue);font-size:10px;letter-spacing:.12em;margin-bottom:8px}.career-role dl{margin-bottom:0}.career-role dt{font-weight:700;font-size:12px;margin-top:18px}.career-role dd{margin:5px 0 0;color:var(--muted);font-size:13px}.career-role a{display:inline-block;margin-top:20px;color:var(--blue);font-weight:700;font-size:12px}
+.career-application{max-width:850px;margin:auto}.career-application h3{font-size:26px}.career-application>p{margin:12px 0 24px;color:var(--muted)}
+@media(max-width:720px){.careers-about,.career-roles{grid-template-columns:1fr}.career-role,.careers-about article{padding:20px}.career-application{padding:22px}.careers .fields{grid-template-columns:1fr}}
+
+/* Location map */
+.location-section{background:#eaf6f9}.location-heading{max-width:760px;margin-bottom:28px}.location-heading p{margin-top:16px;color:var(--muted)}
+.location-map{height:560px;overflow:hidden;border:1px solid var(--line);border-radius:24px;background:white;box-shadow:7px 9px 25px #1d72b80c}.location-map iframe{display:block;width:100%;height:100%}.location-fallback{margin-top:14px;font-size:12px;color:var(--blue)}
+@media(max-width:720px){.location-map{height:620px;border-radius:18px}}
+
+.contact-location{margin-top:24px;scroll-margin-top:100px}.contact-location .location-map{height:420px;border-radius:20px}.contact-location .location-fallback{margin-top:10px}
+@media(max-width:720px){.contact-location .location-map{height:480px}}
+
+/* Align the map card bottom with the contact form on two-column layouts. */
+@media(min-width:851px){
+  .contact-grid{align-items:stretch}
+  .contact-intro{display:flex;flex-direction:column;min-width:0}
+  .contact-location{position:relative;display:flex;flex-direction:column;flex:1;min-height:260px}
+  .contact-location .location-map{position:relative;flex:1;height:auto;min-height:260px}
+  .contact-location .location-map iframe{position:absolute;inset:0}
+  .contact-location .location-fallback{position:absolute;top:100%;left:0;margin-top:10px}
+}
+
+/* Uploaded photographs within the existing restoration block. */
+.restoration-photos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:26px 0 22px}
+.restoration-photos figure{margin:0;min-width:0;overflow:hidden;border:1px solid #ffffff35;border-radius:16px;background:#17333d}
+.restoration-photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.restoration-photos .restoration-fauna{object-position:50% 65%}
+@media(max-width:720px){.restoration-photos{grid-template-columns:1fr 1fr;gap:10px}.restoration-photos figure:first-child{grid-column:1/-1}.restoration-photos figure:first-child img{aspect-ratio:2/1}}
+
+/* Environmental service catalog from the supplied workbook. */
+.services-visible{grid-column:1/-1;position:relative;z-index:1;margin-bottom:12px;min-width:0;scroll-margin-top:100px}
+.services-visible>.eyebrow{color:#8ce5dd}.services-visible>h2{color:white;max-width:800px}.services-visible>.services-intro{max-width:760px}
+.services-group-title{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:28px 0 18px;color:white;font-size:22px}.services-group-title span{color:#9beee7;font-size:11px;font-weight:500;white-space:nowrap}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.service-card{min-width:0;border:1px solid #ffffff35;border-radius:20px;background:#ffffff12;overflow:hidden}
+.service-image{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+.service-content{padding:20px}.service-content h4{margin:0;font-size:15px;line-height:1.5;color:white;font-weight:600;overflow-wrap:anywhere}
+.service-domain{display:block;margin-bottom:9px;color:#9beee7;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.service-scope{margin-top:16px;border-top:1px solid #ffffff35;padding-top:13px}
+.technical .service-scope>summary{font-size:11px;font-weight:600;color:#9beee7;cursor:pointer;padding-right:20px;line-height:1.6}
+.technical .service-scope>summary:after{font-size:18px}
+.service-scope dl{margin:12px 0 0}.service-scope dt{font-size:10px;font-weight:700;color:#9beee7;margin-top:12px}.service-scope dd{margin:4px 0 0;font-size:11px;line-height:1.65;color:#e7f4f8}
+.service-contact{display:inline-flex;margin-top:17px;color:#fff;font-weight:600;font-size:11px;text-underline-offset:4px}
+.technical .services-note{font-size:11px;margin:24px 0 4px;max-width:850px}
+.technical>#technical{grid-column:1/-1}.complementary-list{columns:2;column-gap:36px}.complementary-list li{break-inside:avoid}
+@media(max-width:1050px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.services-grid{grid-template-columns:1fr}.service-content{padding:20px}.services-group-title{align-items:flex-start;font-size:20px}.complementary-list{columns:1}}
+
+/* Show three services per jurisdiction, with independent disclosures. */
+.services-more{margin-top:18px}
+.technical .services-more>summary{display:flex;align-items:center;justify-content:center;min-height:46px;padding:12px 42px 12px 20px;border:1px solid #ffffff45;border-radius:14px;background:#ffffff12;font-size:12px;font-weight:600;color:#9beee7;text-align:center;list-style:none}
+.technical .services-more>summary:after{right:18px;top:12px;font-size:20px}
+.services-more .services-grid{margin-top:18px}
+.services-more .services-less{display:none}
+.services-more[open] .services-less{display:inline}
+.services-more[open] .services-more-label{display:none}
+
+.whatsapp-float{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 5px 20px #0b263933;text-decoration:none;transition:background .2s,transform .2s}
+.whatsapp-float:hover{background:#128c7e;transform:translateY(-2px)}
+.whatsapp-float:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+.whatsapp-float svg{width:31px;height:31px;fill:currentColor}
+@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}}
+</style>
+
+
+
+
+<meta property="og:locale" content="en_US">
+
+<style>.hero:after{background:rgba(11,38,57,.50)!important}</style><link rel="icon" href="favicon.ico"><link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><style>
+.services-grid,.project-grid,.technical,.career-roles{align-items:stretch}
+.service-card{display:flex;flex-direction:column}.service-content{display:flex;flex-direction:column;flex:1}.service-contact{margin-top:auto;padding-top:17px}
+.project-summary{height:100%;display:flex;flex-direction:column}.project-body{flex:1}.project-toggle{margin-top:auto}.project-card[open] .project-summary{height:auto}.project-card:not([open]){align-self:stretch}
+.record-rpas-photo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:14px 0 3px}
+.map-preview{height:100%;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:linear-gradient(145deg,#edf7f7,#d8e9ed);color:#285669}.map-preview strong{font-size:22px}.map-preview span{font-size:12px}
+.preview-toast{position:fixed;bottom:16px;left:16px;max-width:calc(100vw - 100px);background:white;color:#123849;padding:10px 15px;border-radius:12px;z-index:100;font:12px system-ui;box-shadow:0 3px 15px #12384922}
+@media (max-width:720px){header .links[data-closed="true"]{display:none}}
+</style><meta name="robots" content="index,follow"><link rel="canonical" href="https://radix.contact/index-es.html"><meta property="og:url" content="https://radix.contact/index-es.html"><meta property="og:image" content="https://radix.contact/hero-costa-aerea.webp"><style>.rpas-photo-figure,.certificate-figure{margin:14px 0 0}.rpas-photo-figure .record-rpas-photo{display:block;margin:0;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px}.rpas-photo-figure figcaption,.certificate-figure figcaption{font-size:10px;line-height:1.6;color:var(--muted);margin-top:8px}.certificate-details{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.certificate-details summary{font-size:12px;font-weight:700;cursor:pointer;color:var(--navy)}.certificate-figure>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:white}.certificate-figure img{display:block;width:100%;height:auto}.experience-grid{align-items:start}.certificate-figure figcaption{font-weight:400}.rpas-certificate{overflow:hidden}.rpas-record{overflow:hidden}</style><link rel="alternate" hreflang="es" href="https://radix.contact/"><link rel="alternate" hreflang="en" href="https://radix.contact/index-es.html"><link rel="alternate" hreflang="x-default" href="https://radix.contact/"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand-well" href="#home" aria-label="RADIX">
+      <span class="logo"><img src="radix-header.webp" width="1090" height="295" alt="RADIX Consultants" fetchpriority="high"></span>
+    </a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav class="links" id="navigation" aria-label="Main navigation">
+      <a href="#portfolio">Consulting</a>
+      <a href="#services">Services</a>
+      <a href="#rpas">RPAS and LiDAR</a>
+      <a href="#experience">Experience</a>
+      <a href="#ubicacion">Location</a>
+      <a href="#contact">Contact</a>
+      <a href="#careers">Careers</a>
+      
+    <a href="/" hreflang="es" lang="es" aria-label="View this page in Spanish">ES</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <img class="hero-photo" src="hero-costa-aerea.webp" alt="" width="2048" height="1536" fetchpriority="high">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">RADIX / Environmental consulting / Yucatán</span>
+      <h1>Conservation as the root of <em>development.</em></h1>
+      <p>Technical preparation and integration of environmental impact studies, supporting documentation, advanced remote sensing and RPAS flights (LiDAR/multispectral) for residential, industrial and conservation projects in Yucatán.</p>
+      <div class="actions">
+        <a class="button" href="#portfolio">Explore projects ↓</a>
+        <a href="#contact">Discuss a project</a>
+      </div>
+    </div>
+    <nav class="hero-topics" aria-label="Explore sections">
+      <a href="#technical">Technical studies</a>
+      <a href="#rpas">RPAS specialization</a>
+      <a href="#lidar">LiDAR and sensors</a>
+      <a href="#gis">Mapping and GIS</a>
+      <a href="#services">Environmental services</a>
+    </nav>
+    <span class="hero-note">Aerial photography · Coastline and vegetation</span>
+  </div>
+</section>
+
+<section class="section" id="portfolio">
+  <div class="wrap">
+    <div class="portfolio-heading">
+      <span class="eyebrow">01 / Applied consulting</span>
+      <h2 id="portfolio-heading">Environmental consulting projects</h2>
+    </div>
+    <div class="project-carousel" role="region" aria-labelledby="portfolio-heading">
+      <div class="project-grid" id="project-track">
+        <details class="project-card" id="consulting-project-1">
+          <summary class="project-summary">
+            <span class="project-cover"><img src="consultoria-residencial-costa.webp" alt="" loading="lazy" decoding="async" width="2048" height="1152"></span>
+            <h3 class="project-body"><span class="project-title">Coastal high-rise multifamily residential development and coastal single-family residential project</span><span class="button project-toggle"><span class="project-more">See more</span><span class="project-less">See less</span></span></h3>
+          </summary>
+          <div class="project-content">
+            <ul>
+              <li>Carrying Capacity Study</li>
+              <li>Urban and Environmental Feasibility</li>
+              <li>Federal Environmental Impact Assessment (MIA)</li>
+              <li>Application for Land Use Change on Forest Land</li>
+              <li>Project hydraulic study</li>
+              <li>Coastal hydrodynamic study of the project's marine area of influence</li>
+              <li>Bathymetric survey of the marine area adjacent to the project</li>
+              <li>Hydrometeorological risk assessment for the project</li>
+              <li>Technical soil mechanics study</li>
+              <li>Characterization of flora, fauna and environmental parameters on the property and relevant adjacent areas</li>
+              <li>Rescue and relocation program for vulnerable flora and fauna identified in the study area</li>
+              <li>Technical report on regeneration measures for vulnerable or conservation-priority vegetation</li>
+              <li>Mangrove management and conservation program in accordance with applicable Mexican regulations</li>
+              <li>Sea turtle management and conservation program in accordance with applicable regulations</li>
+              <li>Municipal solid waste and special-management waste program</li>
+              <li>Energy performance and consumption assessment</li>
+              <li>Project Self-Sufficiency and Sustainability Study</li>
+              <li>Greenhouse Gas (GHG) Emissions and Dissipated Energy Study for all project phases</li>
+              <li>Drone-Based Photogrammetric Survey, Orthophotography, LiDAR and Digital Terrain Modeling</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="project-card" id="consulting-project-2">
+          <summary class="project-summary">
+            <span class="project-cover"><img src="consultoria-casa-costera.webp" alt="" loading="lazy" decoding="async" width="1344" height="756"></span>
+            <h3 class="project-body"><span class="project-title">Single-family or multifamily residential developments for private, commercial or tourism use in Protected Natural Areas</span><span class="button project-toggle"><span class="project-more">See more</span><span class="project-less">See less</span></span></h3>
+          </summary>
+          <div class="project-content">
+            <ul>
+              <li>Federal Environmental Impact Assessment (MIA)</li>
+              <li>Project hydraulic study</li>
+              <li>Coastal hydrodynamic study of the project's marine area of influence <sup>1</sup></li>
+              <li>Bathymetric survey of the marine area adjacent to the project <sup>1</sup></li>
+              <li>Hydrometeorological risk assessment for the project</li>
+              <li>Technical soil mechanics study</li>
+              <li>Characterization of flora, fauna and environmental parameters on the property and relevant adjacent areas</li>
+              <li>Rescue and relocation program for vulnerable flora and fauna identified in the study area</li>
+              <li>Technical report on regeneration measures for vulnerable or conservation-priority vegetation</li>
+              <li>Mangrove management and conservation program in accordance with applicable Mexican regulations</li>
+              <li>Sea turtle management and conservation program in accordance with applicable regulations <sup>1</sup></li>
+              <li>Municipal solid waste and special-management waste program</li>
+              <li>Energy performance and consumption assessment</li>
+              <li>Project Self-Sufficiency and Sustainability Study</li>
+              <li>Greenhouse Gas (GHG) Emissions and Dissipated Energy Study for all project phases</li>
+              <li>Drone-Based Photogrammetric Survey, Orthophotography, LiDAR and Digital Terrain Modeling</li>
+            </ul>
+            <p class="applicability"><sup>1</sup> Coastal hydrodynamic and bathymetric studies and sea turtle programs apply to projects adjacent to the coastline.</p>
+          </div>
+        </details>
+
+        <details class="project-card" id="consulting-project-3">
+          <summary class="project-summary">
+            <span class="project-cover"><img src="consultoria-industrial.webp" alt="" loading="lazy" decoding="async" width="2048" height="1152"></span>
+            <h3 class="project-body"><span class="project-title">Industrial projects</span><span class="button project-toggle"><span class="project-more">See more</span><span class="project-less">See less</span></span></h3>
+          </summary>
+          <div class="project-content">
+            <ul>
+              <li>Urban and Environmental Feasibility</li>
+              <li>Federal Environmental Impact Assessment (MIA)</li>
+              <li>Application for Land Use Change on Forest Land</li>
+              <li>Project hydraulic study <sup>2</sup></li>
+              <li>Hydrometeorological risk assessment for the project <sup>2</sup></li>
+              <li>Technical soil mechanics study</li>
+              <li>Characterization of flora, fauna and environmental parameters on the property and relevant adjacent areas</li>
+              <li>Rescue and relocation program for vulnerable flora and fauna identified in the study area</li>
+              <li>Technical report on regeneration measures for vulnerable or conservation-priority vegetation</li>
+              <li>Municipal solid waste and special-management waste program</li>
+              <li>Energy performance and consumption assessment</li>
+              <li>Project Self-Sufficiency and Sustainability Study</li>
+              <li>Greenhouse Gas (GHG) Emissions and Dissipated Energy Study for all project phases</li>
+              <li>Drone-Based Photogrammetric Survey, Orthophotography, LiDAR and Digital Terrain Modeling</li>
+              <li>Comprehensive analysis of relevant environmental impacts arising from processes, equipment operation, volumes, use and storage of raw materials, cycles and substances of environmental concern</li>
+            </ul>
+            <p class="applicability"><sup>2</sup> Hydraulic and hydrometeorological risk studies apply when the processes involved or specific circumstances warrant assessment.</p>
+          </div>
+        </details>
+
+        <details class="project-card" id="consulting-project-4">
+          <summary class="project-summary">
+            <span class="project-cover"><img src="consultoria-trabajo-campo.webp" alt="" loading="lazy" decoding="async" width="2048" height="1152"></span>
+            <h3 class="project-body"><span class="project-title">Works and projects that do not require an environmental impact assessment due to their nature</span><span class="button project-toggle"><span class="project-more">See more</span><span class="project-less">See less</span></span></h3>
+          </summary>
+          <div class="project-content">
+            <ul><li>Exemption from submitting a Federal Project-Specific or State General Environmental Impact Assessment</li></ul>
+            <p>Preparation of technical documentation to request an exemption from an environmental impact assessment for activities, processes or infrastructure that do not pose a risk of environmental impacts.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+    <p class="project-confidentiality">Project names and specific details are withheld for confidentiality. Specific documentation is available upon request.</p>
+  </div>
+</section>
+
+<section class="section" id="capabilities">
+  <div class="wrap">
+    <div class="technical">
+<div id="services" class="services-visible"><span id="projects" aria-hidden="true"></span><span class="eyebrow">02 / Environmental services</span><h2>Studies, permits and environmental follow-up.</h2><p class="services-intro">Explore our state and federal environmental services. Expand each procedure to see its scope and explore complementary studies and programs at the end of the catalog.</p>
+<h3 class="services-group-title">State services<span>9 procedures</span></h3><div class="services-grid services-preview">
+<article class="service-card" data-catalog-service="estatal-1"><img class="service-image" src="capacidad-costa.webp" width="2048" height="1365" alt="Aerial view of coastal development and beach" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Carrying Capacity</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SDS</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Technical opinion</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Carrying%20Capacity." target="_blank" rel="noopener noreferrer" data-request-service="Capacidad de Carga">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-2"><img class="service-image" src="merida-panoramica.webp" width="1600" height="900" alt="Reference image of an urban property" loading="lazy" decoding="async" style="object-position:center bottom"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Urban and Environmental Feasibility</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>IMDUT</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Permit</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Urban%20and%20Environmental%20Feasibility." target="_blank" rel="noopener noreferrer" data-request-service="Factibilidad Urbano Ambiental">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-3"><img class="service-image" src="mia-felino-sin-fecha.webp" width="1600" height="895" alt="Wild cat among vegetation at night, with no date or time" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Environmental Impact Assessment</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SDS</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Decision with authorization and conditions</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Environmental%20Impact%20Assessment." target="_blank" rel="noopener noreferrer" data-request-service="Manifestación de Impacto Ambiental">Ask about this service ↗</a></div></article></div>
+<details class="services-more" id="more-estatal-services"><summary><span class="services-more-label">See 6 more state services</span><span class="services-less">Show fewer state services</span></summary><div class="services-grid">
+<article class="service-card" data-catalog-service="estatal-4"><img class="service-image" src="departamentos-cinco-niveles.webp" width="1586" height="992" alt="Illustrative image of five-story apartments in Mérida" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Preventive Report</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Decision and technical opinion</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Preventive%20Report." target="_blank" rel="noopener noreferrer" data-request-service="Informe Preventivo">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-5"><img class="service-image" src="residuos-peligrosos.webp" width="1586" height="992" alt="Illustrative image of hazardous waste storage" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Risk Study</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Decision with technical opinion</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Risk%20Study." target="_blank" rel="noopener noreferrer" data-request-service="Estudio de Riesgo">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-6"><img class="service-image" src="nidificacion-costera.webp" width="2048" height="1152" alt="Bird eggs among shells on the coast" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Exemption from Submitting an Environmental Impact Study</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Exemption authorization</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Exemption%20from%20Submitting%20an%20Environmental%20Impact%20Study." target="_blank" rel="noopener noreferrer" data-request-service="Exención de Presentación de Estudio de Impacto Ambiental">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-7"><img class="service-image" src="manejo-residuos.webp" width="1586" height="992" alt="Illustrative image of waste management and sorting in Mérida" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Single Environmental License</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Deliverable</dt><dd>Study – administrative follow-up and interim reports</dd><dt>Expected outcome</dt><dd>Authorization and follow-up conditions</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Single%20Environmental%20License." target="_blank" rel="noopener noreferrer" data-request-service="Licencia Ambiental Única">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-8"><img class="service-image" src="loro.webp" width="2048" height="1834" alt="Green parrot perched among branches" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Technical Analysis and Opinion on Project Feasibility in the State of Yucatán</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Deliverable</dt><dd>Application</dd><dt>Expected outcome</dt><dd>Non-binding technical opinion</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Technical%20Analysis%20and%20Opinion%20on%20Project%20Feasibility%20in%20the%20State%20of%20Yucat%C3%A1n." target="_blank" rel="noopener noreferrer" data-request-service="Análisis y Opinión Técnica para la Viabilidad de un Proyecto en el Estado de Yucatán">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="estatal-9"><img class="service-image" src="patos-humedal.webp" width="2048" height="1536" alt="Ducks beside wetland vegetation" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">State · Yucatán</span><h4>Follow-up on terms and conditions of state environmental impact decisions</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Deliverable</dt><dd>Documentary follow-up and on-site supervision – interim and final reports</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Follow-up%20on%20terms%20and%20conditions%20of%20state%20environmental%20impact%20decisions." target="_blank" rel="noopener noreferrer" data-request-service="Seguimiento de términos y condicionantes del resolutivo de impacto ambiental estatal">Ask about this service ↗</a></div></article></div></details>
+<h3 class="services-group-title">Federal services<span>12 procedures</span></h3><div class="services-grid services-preview">
+<article class="service-card" data-catalog-service="federal-1"><img class="service-image" src="vegetacion-forestal.webp" width="2048" height="1536" alt="Aerial view of palms and vegetation cover" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Application for Authorization of Land Use Change on Forest Land</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Approval or denial decision – conditions</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Application%20for%20Authorization%20of%20Land%20Use%20Change%20on%20Forest%20Land." target="_blank" rel="noopener noreferrer" data-request-service="Solicitud de Autorización de cambio de uso de suelo en terrenos forestales">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-2"><img class="service-image" src="departamentos-cinco-niveles.webp" width="1586" height="992" alt="Illustrative image of five-story apartments in Mérida" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Preventive Report Application</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Decision – technical opinion</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Preventive%20Report%20Application." target="_blank" rel="noopener noreferrer" data-request-service="Solicitud de Informe Preventivo">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-3"><img class="service-image" src="mia-felino-sin-fecha.webp" width="1600" height="895" alt="Wild cat among vegetation at night, with no date or time" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Environmental Impact Assessment (MIA)</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Approval or denial decision – conditions</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Environmental%20Impact%20Assessment%20%28MIA%29." target="_blank" rel="noopener noreferrer" data-request-service="Manifestación de Impacto Ambiental (MIA)">Ask about this service ↗</a></div></article></div>
+<details class="services-more" id="more-federal-services"><summary><span class="services-more-label">See 9 more federal services</span><span class="services-less">Show fewer federal services</span></summary><div class="services-grid">
+<article class="service-card" data-catalog-service="federal-4"><img class="service-image" src="aves-acuaticas.webp" width="2048" height="1536" alt="Herons and flamingos in shallow water" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Regional Environmental Impact Assessment (MIA)</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Study</dd><dt>Expected outcome</dt><dd>Approval or denial decision – conditions</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Regional%20Environmental%20Impact%20Assessment%20%28MIA%29." target="_blank" rel="noopener noreferrer" data-request-service="Manifestación de Impacto Ambiental (MIA) regional">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-5"><img class="service-image" src="nidificacion-costera.webp" width="2048" height="1152" alt="Bird eggs among shells on the coast" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Exemption and confirmation of non-requirement</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Technical application</dd><dt>Expected outcome</dt><dd>Approval or denial decision – conditions</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Exemption%20and%20confirmation%20of%20non-requirement." target="_blank" rel="noopener noreferrer" data-request-service="Exención y no requerimiento">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-6"><img class="service-image" src="ave-amarilla.webp" width="2048" height="1647" alt="Yellow-breasted bird perched on a branch" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Modification of works and authorization validity period</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Technical application</dd><dt>Expected outcome</dt><dd>Authorization</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Modification%20of%20works%20and%20authorization%20validity%20period." target="_blank" rel="noopener noreferrer" data-request-service="Modificación de obra y vigencia">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-7"><img class="service-image" src="cardenal.webp" width="2048" height="1536" alt="Red bird perched on a branch" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Transfer of ownership</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Technical application</dd><dt>Expected outcome</dt><dd>Authorization</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Transfer%20of%20ownership." target="_blank" rel="noopener noreferrer" data-request-service="Cambio de titularidad">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-8"><img class="service-image" src="patos-humedal.webp" width="2048" height="1536" alt="Ducks beside wetland vegetation" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>COA</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Study – follow-up – interim and final reports</dd><dt>Expected outcome</dt><dd>Follow-up and discharge of obligations</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20COA." target="_blank" rel="noopener noreferrer" data-request-service="COA">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-9"><img class="service-image" src="fototrampeo-zorrillo.webp" width="2048" height="1153" alt="Nighttime wildlife recorded among vegetation" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Hazardous Waste Generator Registration</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Application</dd><dt>Expected outcome</dt><dd>Registry enrollment</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Hazardous%20Waste%20Generator%20Registration." target="_blank" rel="noopener noreferrer" data-request-service="Registro de generador de residuos peligrosos">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-10"><img class="service-image" src="loro.webp" width="2048" height="1834" alt="Green parrot perched among branches" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Application to Register or Renew Wildlife Conservation Management Units</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Application</dd><dt>Expected outcome</dt><dd>Registration and technical follow-up</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Application%20to%20Register%20or%20Renew%20Wildlife%20Conservation%20Management%20Units." target="_blank" rel="noopener noreferrer" data-request-service="Solicitud de Registro o renovación de Unidades de Manejo para la Conservación de Vida Silvestre">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-11"><img class="service-image" src="aves-playeras.webp" width="2048" height="1536" alt="Shorebirds in a wetland" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Registration or Update of PIMVS and Private Collections</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Application</dd><dt>Expected outcome</dt><dd>Registration and technical follow-up</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Registration%20or%20Update%20of%20PIMVS%20and%20Private%20Collections." target="_blank" rel="noopener noreferrer" data-request-service="Registro o actualización de PIMVS y colecciones privadas">Ask about this service ↗</a></div></article>
+<article class="service-card" data-catalog-service="federal-12"><img class="service-image" src="aves-acuaticas.webp" width="2048" height="1536" alt="Herons and flamingos in shallow water" loading="lazy" decoding="async"><div class="service-content"><span class="service-domain">Federal</span><h4>Greenhouse Gas and Compound Emissions Report</h4><details class="service-scope"><summary>See service scope</summary><dl><dt>Authority</dt><dd>SEMARNAT</dd><dt>Deliverable</dt><dd>Report</dd><dt>Expected outcome</dt><dd>Follow-up and acceptance</dd></dl></details><a class="service-contact" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20the%20following%20service%3A%20Greenhouse%20Gas%20and%20Compound%20Emissions%20Report." target="_blank" rel="noopener noreferrer" data-request-service="Reporte de Emisiones de Gases y Compuestos de Efecto Invernadero">Ask about this service ↗</a></div></article></div></details>
+<p class="services-note">The outcome of each procedure depends on the competent authority's assessment. Hiring our services does not guarantee authorization.</p></div>
+
+      <details id="technical"><summary><h2>Complementary studies and programs · 24</h2></summary><p>Explore complementary studies and programs. Their scope and applicability depend on each project's characteristics and needs.</p><ul class="complementary-list"><li>Flora rescue and relocation program</li><li>Fauna rescue and relocation program</li><li>Reforestation program</li><li>Municipal solid waste management program</li><li>Special-management waste program</li><li>Self-sufficiency and sustainability plan</li><li>Energy analysis</li><li>Calculation of Greenhouse Gas and Compound Emissions</li><li>Decommissioning program</li><li>Sea turtle management program</li><li>Mangrove conservation program</li><li>Coastal hydrodynamic study</li><li>Hydraulic geotechnical study</li><li>Soil mechanics study</li><li>Social Impact Assessment</li><li>Flora characterization at the project site</li><li>Fauna characterization at the project site</li><li>Flora characterization in the area of influence and environmental system</li><li>Flora characterization at the project site and in the environmental system</li><li>Orthophoto and digital terrain model</li><li>Digital elevation model</li><li>ZOFEMAT federal maritime-terrestrial zone concession application</li><li>Urban Impact Study</li><li>Tourism Carrying Capacity Calculation</li></ul></details>
+
+      <details id="gis">
+        <summary><h2>Mapping and geographic information systems</h2></summary>
+        <p>Production of maps and spatial analysis for environmental management, ecological planning and environmental impact assessment.</p>
+        <ul>
+          <li>Spatial analysis and geoprocessing for environmental assessment and land-use planning.</li>
+          <li>Integration and analysis of vector and raster information, including environmental and territorial data.</li>
+          <li>Calculation and analysis of spectral indices (NDVI, NDWI and related indices).</li>
+          <li>Integration of artificial intelligence tools for classification, extraction and analysis of geospatial information.</li>
+          <li>Multi-criteria analysis and spatial modeling for environmental suitability and compatibility assessment.</li>
+          <li>Remote sensing and satellite image interpretation for analysis of land cover and environmental conditions.</li>
+          <li>Automation of geospatial processes using Graphical Modeler and Python/PyQGIS.</li>
+          <li>Management of coordinate reference systems, projections and transformations to integrate mapping sources.</li>
+        </ul>
+      </details>
+
+      <details id="rpas">
+        <summary><h2>RPAS operational specialization and applications</h2></summary>
+        <p>Planning and execution of unmanned aircraft missions under strict ethical flight and aviation safety protocols designed to avoid impacts on wildlife.</p>
+        <ul>
+          <li><strong>Precision Agriculture and Botany:</strong> Scheduled systematic flights to analyze water stress and nutrient balance in crops; vegetation indices (NDVI, NDRE) for early detection of pests, weeds and variability in plant vigor; automated seed dispersal for large-scale reforestation; inventory and counting of endemic or invasive plant species.</li>
+          <li><strong>Wildlife Monitoring:</strong> Censuses and population density estimates for birds, marine mammals and large herbivores using thermal cameras (FLIR) and optical sensors to avoid acoustic or visual disturbance; nighttime surveys, detection of concealed nests and burrows, and deterrent surveillance against poaching in protected areas.</li>
+          <li><strong>Marine Biology and Coastal Environments:</strong> Non-invasive aerial tracking of marine megafauna (cetaceans, elasmobranchs/sharks and sea turtles); orthomosaics and shallow-water photogrammetry to map and monitor coral reefs; spatiotemporal assessment of coastal erosion dynamics and mangrove ecological health.</li>
+          <li><strong>Forest Conservation and Management:</strong> Mapping canopy health and density; aerial oversight and early detection of illegal logging; quantitative monitoring of deforestation rates; accurate perimeter delineation and severity assessment in wildfire-affected areas.</li>
+          <li><strong>Critical Ecosystem Monitoring:</strong> Technical inspection and data collection in wetlands, peatlands and high mountain areas where ground access is difficult, risky or damaging to microhabitats.</li>
+          <li><strong>Safety and Mitigation Protocols:</strong> Tangential flight profiles to avoid flight responses in sensitive species and adherence to aviation regulations (FAA Part 107 / AFAC), with coordination of airspace and Protected Natural Areas.</li>
+        </ul>
+      </details>
+
+      <details id="lidar">
+        <summary><h2>Payload technologies and sensors (LiDAR and remote sensing)</h2></summary>
+        <p>Integration of advanced sensors for precise three-dimensional modeling, structural characterization and biophysical assessment of ecosystems.</p>
+        <ul>
+          <li><strong>LiDAR (Active Laser Pulses):</strong> Generation of high-density 3D point clouds capable of penetrating vegetation canopies to estimate forest biomass, analyze vertical vegetation structure and obtain precise bare-earth topography (DTM/DEM).</li>
+          <li><strong>Multispectral and Hyperspectral:</strong> Measurement of spectral reflectance in calibrated bands (RED, NIR, RedEdge) to calculate indices (NDVI, NDRE) and assess chlorophyll, water stress and photosynthetic vigor.</li>
+          <li><strong>Thermal (FLIR Infrared):</strong> Detection of thermal signatures and differential infrared emissions for nighttime wildlife censuses, nest and burrow detection below open canopies, and thermal anomaly inspections.</li>
+          <li><strong>High-Resolution RGB and Photogrammetry:</strong> Georeferenced aerial photography and video for multi-scale orthomosaics, digital elevation models and three-dimensional photogrammetry with ground control.</li>
+          <li><strong>Workflow and Data Processing:</strong> Proficiency in Pix4Dmapper, Pix4Dfields, Agisoft Metashape, QGroundControl, DroneDeploy and Pix4Dcapture for autonomous mission design, overlap control, radiometric calibration and integration with GIS platforms (QGIS/ArcGIS).</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="wrap">
+    <span class="eyebrow">03 / Technical experience</span>
+    <h2>Expertise behind every project.</h2>
+    <div class="experience-grid">
+      <div>
+        <details class="record rpas-record" open>
+          <summary>RPAS Pilot &amp; Remote Sensing Specialist<small>FAA Part 107 · Applied remote sensing and advanced sensors · Mérida</small></summary><figure class="rpas-photo-figure"><img class="record-rpas-photo" src="rpas-dron.webp" alt="Drone in field operation for remote sensing" width="1248" height="832"><figcaption>RPAS aircraft field operations</figcaption></figure>
+          <p>Planning and operation of RPAS missions integrating advanced payloads (LiDAR, FLIR thermal, multispectral and RGB sensors). Flights for precision agriculture, non-invasive wildlife surveys, shallow-water bathymetry, canopy-penetrating 3D terrain modeling and characterization of mangroves and coastal ecosystems under aviation safety protocols.</p>
+        </details>
+        <details class="record">
+          <summary>Project Supervisor<small>Ducks Unlimited de México (DUMAC) · Mérida · 2014–2016</small></summary>
+          <p>Rehabilitation projects involving sampling for laboratory analysis of physicochemical variables and monitoring of waterbirds and mangrove seedlings as success indicators. Field monitoring, statistical analysis of databases and preparation of technical studies.</p>
+        </details>
+        <details class="record">
+          <summary>Operations Lead (Bird Section)<small>COPREMIA S.C.P. · 2015</small></summary>
+          <p>Design and execution of ornithological sampling by capture and visual detection within an area designated for a wind farm in Dzilam de Bravo, Yucatán, to support preparation of the environmental impact assessment.</p>
+        </details>
+        <details class="record">
+          <summary>Environmental Consultant<small>2018–2021 · 2021–2022</small></summary>
+          <ul class="organizations">
+            <li>AXIS INGENIERIA Y MEDIO AMBIENTE · 2018–2021</li>
+            <li>HABITEMOS GESTIÓN AMBIENTAL · 2021–2022</li>
+          </ul>
+          <p>Drafting, planning and execution of technical and scientific studies for environmental impact assessments, soil studies, flora and fauna surveys, environmental risk and feasibility assessments.</p>
+          <p>Direct liaison with project developers, field monitoring, GIS processing and statistical analyses. Interpretation of findings under Mexican regulations to identify and assess impacts, define mitigation measures and respond to authority observations.</p>
+        </details>
+      </div>
+      <div>
+        <div class="degree rpas-certificate"><small>Aviation Certification · Historical documentation</small><h3>sUAS / RPAS Remote Pilot (FAA Part 107)</h3>
+<details class="certificate-details" open><summary>FAA Remote Pilot Certificate</summary>
+<figure class="certificate-figure"><a href="rpas-certificado-publico.png" download="Certificado_RPAS_vista_publica.png" title="Download a copy with personal details redacted"><img src="rpas-certificado-publico.png" alt="Temporary FAA remote pilot certificate of Nicolás Andrés Medina Razo, private information redacted" width="1062" height="1088"></a>
+<figcaption>Issued May 15, 2023. Historical temporary certificate (valid for 120 days); it does not establish current certification status. Personal data protected.</figcaption></figure>
+</details></div>
+        <div class="degree"><small>2014</small><h3>Bachelor's Degree in Biology / Marine Biology (UADY)</h3></div>
+        <div class="degree"><small>2019</small><h3>Master of Science in Tropical Natural Resource Management</h3></div>
+        <details class="courses">
+          <summary>Courses, workshops and technical specializations</summary>
+          <ul>
+            <li>LiDAR and 3D Photogrammetry Operation and Data Processing<span>Pix4Dmapper, Agisoft Metashape, Pix4Dfields and QGIS/ArcGIS</span></li>
+            <li>Air Traffic Control and Operational Aeronautical Meteorology<span>SENEAM / SCT</span></li>
+            <li>Environmental Epidemiology Workshop<span>Regional Research Center – Social Medicine Area</span></li>
+            <li>Distribution and abundance of waterbirds in salt ponds of the Ría Celestún Biosphere Reserve<span>Young Researchers' Research and Development Congress</span></li>
+            <li>Modeling space to model niches and distributions using frequentist and Bayesian tools<span>Course/workshop. Academic Unit of Science and Technology – UNAM</span></li>
+            <li>Research Design and Methods of Analysis<span>Graduate Studies and Research Unit – CCBA – UADY</span></li>
+            <li>Molecular Techniques for Biological Identification in Plants<span>Research placement. UADY</span></li>
+            <li>Sampling and identification techniques for seabirds in Guerrero Negro Bay, Baja California Sur<span>Research placement. UABCS</span></li>
+            <li>Statistical Models in Biological Research<span>Research placement. UABCS</span></li>
+            <li>Mapping and GIS for Natural Resource Management<span>Graduate Studies and Research Unit – CCBA – UADY</span></li>
+            <li>Multivariate Analysis for Ecology and Systematics<span>Graduate Studies and Research Unit – CCBA – UADY</span></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-intro">
+      <span class="eyebrow">04 / Contact</span>
+      <h2>Let's talk about your project.</h2>
+      <p>Tell us where your project is located, what stage it is in and what you need to address.</p>
+      <div class="contact-info">
+        <a href="tel:+529996366148">+52 999 636 6148</a>
+        <span>Mérida, Yucatán · Mexico</span>
+      </div>
+<div class="contact-location" id="ubicacion">
+    <div class="location-map"><iframe src="https://storage.googleapis.com/maps-solutions-aqmeng2ptd/locator-plus/pwj7/locator-plus.html" width="100%" height="100%" style="border:0;" loading="lazy" title="RADIX location map" allowfullscreen></iframe></div>
+    <p class="location-fallback"><a href="https://storage.googleapis.com/maps-solutions-aqmeng2ptd/locator-plus/pwj7/locator-plus.html" target="_blank" rel="noopener noreferrer">Open location map ↗</a></p>
+</div>
+    </div>
+
+    <div class="form-panel">
+      <div class="form-head mono">
+        <span>Project brief / RADIX</span>
+        <span>* Required</span>
+      </div>
+      <form id="consultationForm" action="https://formspree.io/f/xwplgylw" method="POST">
+        <input type="hidden" name="_subject" value="RADIX — Initial project assessment">
+        <div class="fields">
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input id="name" name="name" autocomplete="name" maxlength="120" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email address *</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com">
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" autocomplete="organization" maxlength="160" placeholder="Organization or project">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="Include country code">
+          </div>
+          <div class="field">
+            <label for="location">Project location *</label>
+            <input id="location" name="location" required maxlength="200" placeholder="Municipality, state">
+          </div>
+          <div class="field">
+            <label for="stage">Project stage *</label>
+            <select id="stage" name="stage" required>
+              <option value="">Select a stage</option>
+              <option>Planning / feasibility</option>
+              <option>Permitting</option>
+              <option>Construction</option>
+              <option>Operation</option>
+              <option>Corrective measures</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="service">Area of support *</label>
+            <select id="service" name="service" required>
+              <option value="">Select an area</option>
+              <option value="studies">Studies and feasibility</option>
+              <option value="permits">Permits and procedures</option>
+              <option value="compliance">Compliance and response</option>
+              <option value="scope">Help defining project scope</option>
+              <option value="rpas">RPAS / LiDAR survey</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="details">Project context *</label>
+            <textarea id="details" name="details" required maxlength="5000" placeholder="Describe the activity, approximate area, available studies and your main question." rows="3"></textarea>
+          </div>
+        </div>
+        <label class="consent">
+          <input type="checkbox" name="contact_consent" required>
+          <span>I authorize RADIX to contact me about this request. This form is processed through Formspree. See the <a href="form-submission-information.html">form submission information</a>.</span>
+        </label>
+        <button class="button" id="submit-request" type="submit">Submit for initial review</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        <p class="form-foot">This request starts a conversation; it is not a technical opinion or an authorization.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="section careers" id="careers" aria-labelledby="careers-title"><div class="wrap">
+<div class="careers-heading"><span class="eyebrow">05 / Careers</span><h2 id="careers-title">Your talent, at the root of change.</h2><p>We connect science, environmental law and technology to support better decisions about land use. Explore the roles that can contribute to RADIX and NODO by RADIX.</p></div>
+<div class="careers-about"><article><span class="kicker">RADIX</span><h3>Science applied to responsible development.</h3><p>We are an environmental consulting firm in Mérida, Yucatán. We integrate environmental impact studies, urban and environmental feasibility assessments, spatial analysis, monitoring and conservation strategies. Our work combines field evidence, mapping and regulatory review to support projects from their planning stage.</p></article>
+<article><span class="kicker">NODO by RADIX</span><h3>Technology for environmental work.</h3><p>We develop NODO to organize environmental projects, clients and case files. Its document editor, territorial inquiry tools and report export capabilities help connect technical information and collaborative work. We seek people who can improve its usefulness, reliability and ease of use.</p></article></div>
+<div class="careers-values"><h3>What we look for in people</h3><p>Integrity, curiosity, technical rigor and commitment to conservation. We value clear communication, respect, collaboration across disciplines and the ability to document decisions and learn. Share examples of your work and its impact; we assess the competencies relevant to each role.</p></div>
+<h3>Areas and roles of interest</h3><p>These profiles guide our talent search. Opportunities and terms are confirmed individually according to each project's needs.</p><div class="career-roles"><details class="career-role"><summary><small>RADIX</small>Environmental Law Doctoral Specialist</summary><dl><dt>Responsibilities</dt><dd>Lead environmental legal review of studies, permits and regulatory compliance; develop criteria and support responses to authorities.</dd><dt>Credentials and experience</dt><dd>Doctorate in Law or Environmental Law, legal training and proven experience with Mexican environmental regulation.</dd><dt>Skills</dt><dd>Rigorous interpretation, clear reasoning, ethics and ability to translate regulations into verifiable actions.</dd></dl><a href="#career-application" data-career-role="0">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>RADIX</small>Agricultural Engineer</summary><dl><dt>Responsibilities</dt><dd>Assess soils, productive land uses and vegetation; design restoration, management and conservation measures for rural projects.</dd><dt>Credentials and experience</dt><dd>Degree in Agronomy and professional license where applicable; experience in soils, sustainable management and fieldwork.</dd><dt>Skills</dt><dd>Technical judgment, observation, field planning and collaboration with communities and multidisciplinary teams.</dd></dl><a href="#career-application" data-career-role="1">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>RADIX</small>Biologist</summary><dl><dt>Responsibilities</dt><dd>Characterize flora and fauna, analyze impacts and integrate prevention, mitigation and monitoring measures into environmental studies.</dd><dt>Credentials and experience</dt><dd>Bachelor's degree in Biology; experience in inventories, sampling methods, data analysis and technical writing.</dd><dt>Skills</dt><dd>Taxonomic identification, care of evidence, responsibility in the field and precise communication.</dd></dl><a href="#career-application" data-career-role="2">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>RADIX</small>Marine Biologist</summary><dl><dt>Responsibilities</dt><dd>Assess coastal and marine ecosystems, environmental quality and carrying capacity; propose conservation and monitoring measures.</dd><dt>Credentials and experience</dt><dd>Bachelor's degree in Marine Biology or related field; experience in coastal ecology, sampling and environmental data analysis.</dd><dt>Skills</dt><dd>Ecosystem thinking, disciplined sampling, field safety and synthesis of findings.</dd></dl><a href="#career-application" data-career-role="3">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>NODO</small>Systems Engineer — NODO</summary><dl><dt>Responsibilities</dt><dd>Maintain NODO integrations, databases, authentication, backups and deployments; improve availability and response times.</dd><dt>Credentials and experience</dt><dd>Systems Engineering degree or related field, or equivalent demonstrable experience; Python, SQL, APIs, Linux and cloud services.</dd><dt>Skills</dt><dd>Methodical troubleshooting, documentation, data protection and operational ownership.</dd></dl><a href="#career-application" data-career-role="4">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>NODO</small>Senior Developer — NODO</summary><dl><dt>Responsibilities</dt><dd>Lead case-file editor, CRM and document export features; review code and improve architecture, testing and user experience.</dd><dt>Credentials and experience</dt><dd>Solid experience delivering production software; React, JavaScript/TypeScript, Python/Flask, SQL and API design; portfolio or verifiable projects.</dd><dt>Skills</dt><dd>Autonomy, product judgment, mentoring, accessibility and the ability to turn technical environmental needs into useful software.</dd></dl><a href="#career-application" data-career-role="5">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>RADIX</small>GIS and Remote Sensing Specialist</summary><dl><dt>Responsibilities</dt><dd>Integrate maps, analyze territorial constraints and process satellite, RPAS and LiDAR data to support environmental decisions.</dd><dt>Credentials and experience</dt><dd>Training in Geography, Geomatics, environmental sciences or a related field; proficiency in QGIS/ArcGIS, reference systems and spatial analysis.</dd><dt>Skills</dt><dd>Spatial accuracy, source traceability, analytical thinking and visual clarity.</dd></dl><a href="#career-application" data-career-role="6">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>RADIX</small>Environmental Engineer</summary><dl><dt>Responsibilities</dt><dd>Integrate environmental impact studies and water and waste management programs; assess measures and monitor compliance.</dd><dt>Credentials and experience</dt><dd>Degree in Environmental Engineering or a related field; experience in studies, environmental indicators, regulations and reporting.</dd><dt>Skills</dt><dd>Quantitative analysis, organization, attention to detail and evidence-based solutions.</dd></dl><a href="#career-application" data-career-role="7">I'm interested in this role ↗</a></details><details class="career-role"><summary><small>NODO</small>UX/UI Designer — NODO</summary><dl><dt>Responsibilities</dt><dd>Research workflows and design accessible interfaces for case files, tables and tools; validate prototypes with users.</dd><dt>Credentials and experience</dt><dd>Digital product portfolio, proficiency in Figma or equivalent, and experience in responsive design and accessibility.</dd><dt>Skills</dt><dd>Empathy, synthesis, visual consistency and close collaboration with developers and environmental specialists.</dd></dl><a href="#career-application" data-career-role="8">I'm interested in this role ↗</a></details></div>
+<div class="form-panel career-application" id="career-application"><span class="eyebrow">RADIX + NODO</span><h3>Let's talk about your talent.</h3><p>Share your profile and how you would like to contribute. * Required fields.</p>
+<form id="careerForm" action="https://formspree.io/f/xwplgylw" method="POST"><input type="hidden" name="_subject" value="RADIX / NODO — Talent application"><input type="hidden" name="application_language" value="en"><div class="fields"><div class="field"><label for="career-name">Full name *</label><input id="career-name" name="name" type="text" autocomplete="name" maxlength="120" required></div><div class="field"><label for="career-email">Email address *</label><input id="career-email" name="email" type="email" autocomplete="email" maxlength="254" required></div><div class="field"><label for="career-phone">Phone</label><input id="career-phone" name="phone" type="tel" autocomplete="tel" maxlength="120"></div><div class="field"><label for="career-location">City and country *</label><input id="career-location" name="location" type="text" autocomplete="address-level2" maxlength="120" required></div>
+<div class="field full"><label for="career-role">Role of interest *</label><select id="career-role" name="role" required><option value="">Select a role</option><option value="0">Environmental Law Doctoral Specialist</option><option value="1">Agricultural Engineer</option><option value="2">Biologist</option><option value="3">Marine Biologist</option><option value="4">Systems Engineer — NODO</option><option value="5">Senior Developer — NODO</option><option value="6">GIS and Remote Sensing Specialist</option><option value="7">Environmental Engineer</option><option value="8">UX/UI Designer — NODO</option><option value="open">Open application / other role</option></select></div>
+<div class="field full"><label for="career-background">Relevant education and experience *</label><textarea id="career-background" name="background" required maxlength="3000" rows="3"></textarea></div>
+<div class="field full"><label for="career-portfolio">Link to résumé, LinkedIn or portfolio *</label><input id="career-portfolio" name="portfolio_url" type="url" placeholder="https://" required maxlength="1000" aria-describedby="career-link-help"><small id="career-link-help">Share an accessible link for review. Do not include identity documents, banking details or sensitive information.</small></div>
+<div class="field full"><label for="career-motivation">How would you like to contribute to RADIX or NODO? *</label><textarea id="career-motivation" name="motivation" required maxlength="3000" rows="3"></textarea></div></div>
+<label class="consent"><input type="checkbox" name="recruitment_consent" required><span>I authorize RADIX to review my application and contact me to evaluate my profile. Data and links are processed through Formspree for this purpose. See the <a href="form-submission-information.html">form submission information</a>.</span></label>
+<button class="button" type="submit">Submit application</button><p id="career-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></p><p class="form-foot">Submitting an application does not guarantee a vacancy, interview or employment. If your profile matches an opportunity, we may contact you.</p></form></div></div></section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="foot-brand">
+      <img src="radix-footer-negativo.webp" alt="RADIX Consultants">
+      <span>© <span id="year">2026</span> RADIX · Environmental Consulting · Yucatán, Mexico</span>
+    </div>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+
+
+
+<a class="whatsapp-float" href="https://wa.me/529996366148?text=Hello%2C%20I%20would%20like%20information%20about%20RADIX%27s%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewbox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 .8A15.1 15.1 0 0 0 3 23.6L.8 31.2l7.8-2A15.2 15.2 0 1 0 16 .8zm0 27.5a12.4 12.4 0 0 1-6.3-1.7l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.5 12.5 0 1 1 16 28.3zm6.9-9.3c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2l-1.2 1.5c-.2.2-.4.3-.8.1a10.2 10.2 0 0 1-3-1.8 11.2 11.2 0 0 1-2.1-2.6c-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2 0-.5 0-.7l-1.2-2.8c-.3-.7-.6-.6-.9-.6h-.7c-.3 0-.7.1-1 .5a4.2 4.2 0 0 0-1.3 3.1c0 1.8 1.3 3.6 1.5 3.8.2.3 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.2 1.6.2 2.2.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"></path></svg></a>
+<script>
+const menu=document.querySelector('.menu'), nav=document.querySelector('.links');
+function syncMenu(){ const mobile=matchMedia('(max-width:720px)').matches; menu.hidden=!mobile; nav.dataset.closed=mobile&&menu.getAttribute('aria-expanded')!=='true'?'true':'false'; }
+menu.addEventListener('click',()=>{menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded')==='true'?'false':'true');syncMenu();}); nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');syncMenu();}));window.addEventListener('resize',syncMenu);syncMenu();
+document.querySelectorAll('form').forEach(form=>{
+form.addEventListener('submit',async event=>{
+ event.preventDefault();
+ const status=form.querySelector('.form-status'),submit=form.querySelector('[type=submit]');
+ if(!submit||submit.disabled)return;
+ submit.disabled=true;
+ if(status)status.textContent='Sending…';
+ try{
+ const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+ if(!response.ok)throw new Error('Submission error');
+ form.reset();
+ if(status)status.textContent='Thank you. Your information was submitted successfully.';
+ }catch(error){if(status)status.textContent='Your submission could not be sent. Please try again or contact RADIX through WhatsApp.';}
+ finally{submit.disabled=false;}
+});
+});
+</script></body>
 </html>
